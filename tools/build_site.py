@@ -297,6 +297,10 @@ FAQ_FIXES = [
      'Si necesitás funcionalidades avanzadas, te lo avisamos antes.',
      'Sin costos por factura emitida y sin sorpresas. Si necesitás más usuarios o funcionalidades avanzadas, '
      'tienen un costo adicional que te informamos antes de sumarlos.'),
+    # «Si sabés usar una app de mensajería…» prometía de más (decisión del usuario, 2026-11-30)
+    ('- No, TeFacturo está pensado para ser intuitivo y minimalista. Si sabés usar una app de mensajería, ya tenés lo '
+     'necesario para facturar con nosotros. Además, te acompañamos en cada paso del proceso.',
+     '- No, TeFacturo está pensado para usarse sin conocimientos técnicos, y te acompañamos desde el primer día.'),
 ]
 
 TRAJECTORY = [
